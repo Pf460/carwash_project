@@ -1,0 +1,1225 @@
+{
+  "schemaVersion": 5,
+  "root": "C:\\Projects\\CarwashProject",
+  "generatedAt": 1797302336813,
+  "files": [
+    {
+      "path": "booking/__init__.py",
+      "lang": "python",
+      "mtimeMs": 1797294585148.34,
+      "symbols": [],
+      "imports": [],
+      "importDetails": [],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "booking/admin.py",
+      "lang": "python",
+      "mtimeMs": 1797301379285.7424,
+      "symbols": [],
+      "imports": [
+        "django/contrib",
+        "./models"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/contrib",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "admin",
+              "local": "admin",
+              "kind": "named"
+            }
+          ]
+        },
+        {
+          "specifier": "./models",
+          "line": 2,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "*",
+              "local": "*",
+              "kind": "glob"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "register",
+          "line": 4,
+          "from": "",
+          "fromId": null,
+          "qualifier": "admin.site"
+        },
+        {
+          "name": "register",
+          "line": 5,
+          "from": "",
+          "fromId": null,
+          "qualifier": "admin.site"
+        },
+        {
+          "name": "register",
+          "line": 6,
+          "from": "",
+          "fromId": null,
+          "qualifier": "admin.site"
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "booking/apps.py",
+      "lang": "python",
+      "mtimeMs": 1797294585136.2761,
+      "symbols": [
+        {
+          "name": "BookingConfig",
+          "kind": "class",
+          "line": 4,
+          "endLine": 5,
+          "exported": true,
+          "signature": "BookingConfig",
+          "file": "booking/apps.py",
+          "id": "sym:v1:booking%2Fapps.py#class:BookingConfig@1",
+          "scope": [],
+          "ordinal": 1
+        }
+      ],
+      "imports": [
+        "django/apps"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/apps",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "AppConfig",
+              "local": "AppConfig",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "booking/migrations/__init__.py",
+      "lang": "python",
+      "mtimeMs": 1797294585150.34,
+      "symbols": [],
+      "imports": [],
+      "importDetails": [],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "booking/migrations/0001_initial.py",
+      "lang": "python",
+      "mtimeMs": 1797302336531.6895,
+      "symbols": [
+        {
+          "name": "Migration",
+          "kind": "class",
+          "line": 7,
+          "endLine": 43,
+          "exported": true,
+          "signature": "Migration",
+          "file": "booking/migrations/0001_initial.py",
+          "id": "sym:v1:booking%2Fmigrations%2F0001_initial.py#class:Migration@1",
+          "scope": [],
+          "ordinal": 1
+        }
+      ],
+      "imports": [
+        "django/db/models/deletion",
+        "django/db"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/db/models/deletion",
+          "line": 3,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": null,
+              "local": "django",
+              "kind": "package"
+            }
+          ]
+        },
+        {
+          "specifier": "django/db",
+          "line": 4,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "migrations",
+              "local": "migrations",
+              "kind": "named"
+            },
+            {
+              "imported": "models",
+              "local": "models",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "CreateModel",
+          "line": 15,
+          "from": "",
+          "fromId": null,
+          "qualifier": "migrations"
+        },
+        {
+          "name": "AutoField",
+          "line": 18,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "IntegerField",
+          "line": 19,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 20,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CreateModel",
+          "line": 23,
+          "from": "",
+          "fromId": null,
+          "qualifier": "migrations"
+        },
+        {
+          "name": "AutoField",
+          "line": 26,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 27,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "DecimalField",
+          "line": 28,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "IntegerField",
+          "line": 29,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CreateModel",
+          "line": 32,
+          "from": "",
+          "fromId": null,
+          "qualifier": "migrations"
+        },
+        {
+          "name": "AutoField",
+          "line": 35,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "DateTimeField",
+          "line": 36,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 37,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 38,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "ForeignKey",
+          "line": 39,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "ForeignKey",
+          "line": 40,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "booking/models.py",
+      "lang": "python",
+      "mtimeMs": 1797302292756.7554,
+      "symbols": [
+        {
+          "name": "Service",
+          "kind": "class",
+          "line": 3,
+          "endLine": 10,
+          "exported": true,
+          "signature": "Service",
+          "file": "booking/models.py",
+          "id": "sym:v1:booking%2Fmodels.py#class:Service@1",
+          "scope": [],
+          "ordinal": 1
+        },
+        {
+          "name": "__str__",
+          "kind": "method",
+          "line": 9,
+          "endLine": 10,
+          "exported": false,
+          "signature": "__str__(self)",
+          "file": "booking/models.py",
+          "id": "sym:v1:booking%2Fmodels.py#class:Service@1/method:__str__@1",
+          "scope": [
+            {
+              "kind": "class",
+              "name": "Service",
+              "ordinal": 1
+            }
+          ],
+          "ordinal": 1
+        },
+        {
+          "name": "Box",
+          "kind": "class",
+          "line": 12,
+          "endLine": 23,
+          "exported": true,
+          "signature": "Box",
+          "file": "booking/models.py",
+          "id": "sym:v1:booking%2Fmodels.py#class:Box@1",
+          "scope": [],
+          "ordinal": 1
+        },
+        {
+          "name": "__str__",
+          "kind": "method",
+          "line": 22,
+          "endLine": 23,
+          "exported": false,
+          "signature": "__str__(self)",
+          "file": "booking/models.py",
+          "id": "sym:v1:booking%2Fmodels.py#class:Box@1/method:__str__@1",
+          "scope": [
+            {
+              "kind": "class",
+              "name": "Box",
+              "ordinal": 1
+            }
+          ],
+          "ordinal": 1
+        },
+        {
+          "name": "Order",
+          "kind": "class",
+          "line": 25,
+          "endLine": 34,
+          "exported": true,
+          "signature": "Order",
+          "file": "booking/models.py",
+          "id": "sym:v1:booking%2Fmodels.py#class:Order@1",
+          "scope": [],
+          "ordinal": 1
+        },
+        {
+          "name": "__str__",
+          "kind": "method",
+          "line": 33,
+          "endLine": 34,
+          "exported": false,
+          "signature": "__str__(self)",
+          "file": "booking/models.py",
+          "id": "sym:v1:booking%2Fmodels.py#class:Order@1/method:__str__@1",
+          "scope": [
+            {
+              "kind": "class",
+              "name": "Order",
+              "ordinal": 1
+            }
+          ],
+          "ordinal": 1
+        }
+      ],
+      "imports": [
+        "django/db"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/db",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "models",
+              "local": "models",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "AutoField",
+          "line": 4,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 5,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "DecimalField",
+          "line": 6,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "IntegerField",
+          "line": 7,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "AutoField",
+          "line": 13,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "IntegerField",
+          "line": 14,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 21,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "AutoField",
+          "line": 26,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "DateTimeField",
+          "line": 27,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "ForeignKey",
+          "line": 28,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "ForeignKey",
+          "line": 29,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 30,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        },
+        {
+          "name": "CharField",
+          "line": 31,
+          "from": "",
+          "fromId": null,
+          "qualifier": "models"
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "booking/tests.py",
+      "lang": "python",
+      "mtimeMs": 1797294585147.339,
+      "symbols": [],
+      "imports": [
+        "django/test"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/test",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "TestCase",
+              "local": "TestCase",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "booking/views.py",
+      "lang": "python",
+      "mtimeMs": 1797294585148.34,
+      "symbols": [],
+      "imports": [
+        "django/shortcuts"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/shortcuts",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "render",
+              "local": "render",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "config/__init__.py",
+      "lang": "python",
+      "mtimeMs": 1797294197983.5688,
+      "symbols": [],
+      "imports": [],
+      "importDetails": [],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "config/asgi.py",
+      "lang": "python",
+      "mtimeMs": 1797294197980.5725,
+      "symbols": [],
+      "imports": [
+        "os",
+        "django/core/asgi"
+      ],
+      "importDetails": [
+        {
+          "specifier": "os",
+          "line": 10,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": null,
+              "local": "os",
+              "kind": "package"
+            }
+          ]
+        },
+        {
+          "specifier": "django/core/asgi",
+          "line": 12,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "get_asgi_application",
+              "local": "get_asgi_application",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "setdefault",
+          "line": 14,
+          "from": "",
+          "fromId": null,
+          "qualifier": "os.environ"
+        },
+        {
+          "name": "get_asgi_application",
+          "line": 16,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "config/settings.py",
+      "lang": "python",
+      "mtimeMs": 1797294611902.1306,
+      "symbols": [],
+      "imports": [
+        "pathlib"
+      ],
+      "importDetails": [
+        {
+          "specifier": "pathlib",
+          "line": 13,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "Path",
+              "local": "Path",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "Path",
+          "line": 16,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        },
+        {
+          "name": "resolve",
+          "line": 16,
+          "from": "",
+          "fromId": null,
+          "qualifier": "Path(__file__)"
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "config/urls.py",
+      "lang": "python",
+      "mtimeMs": 1797297984521.0955,
+      "symbols": [],
+      "imports": [
+        "django/contrib",
+        "django/urls",
+        "django/urls/conf"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/contrib",
+          "line": 17,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "admin",
+              "local": "admin",
+              "kind": "named"
+            }
+          ]
+        },
+        {
+          "specifier": "django/urls",
+          "line": 18,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "path",
+              "local": "path",
+              "kind": "named"
+            }
+          ]
+        },
+        {
+          "specifier": "django/urls/conf",
+          "line": 19,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "include",
+              "local": "include",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "path",
+          "line": 22,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        },
+        {
+          "name": "include",
+          "line": 23,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        },
+        {
+          "name": "path",
+          "line": 23,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "config/wsgi.py",
+      "lang": "python",
+      "mtimeMs": 1797294197983.5688,
+      "symbols": [],
+      "imports": [
+        "os",
+        "django/core/wsgi"
+      ],
+      "importDetails": [
+        {
+          "specifier": "os",
+          "line": 10,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": null,
+              "local": "os",
+              "kind": "package"
+            }
+          ]
+        },
+        {
+          "specifier": "django/core/wsgi",
+          "line": 12,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "get_wsgi_application",
+              "local": "get_wsgi_application",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "setdefault",
+          "line": 14,
+          "from": "",
+          "fromId": null,
+          "qualifier": "os.environ"
+        },
+        {
+          "name": "get_wsgi_application",
+          "line": 16,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "manage.py",
+      "lang": "python",
+      "mtimeMs": 1797294197978.5718,
+      "symbols": [
+        {
+          "name": "main",
+          "kind": "function",
+          "line": 7,
+          "endLine": 18,
+          "exported": true,
+          "signature": "main()",
+          "file": "manage.py",
+          "id": "sym:v1:manage.py#function:main@1",
+          "scope": [],
+          "ordinal": 1
+        }
+      ],
+      "imports": [
+        "os",
+        "sys",
+        "django/core/management"
+      ],
+      "importDetails": [
+        {
+          "specifier": "os",
+          "line": 3,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": null,
+              "local": "os",
+              "kind": "package"
+            }
+          ]
+        },
+        {
+          "specifier": "sys",
+          "line": 4,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": null,
+              "local": "sys",
+              "kind": "package"
+            }
+          ]
+        },
+        {
+          "specifier": "django/core/management",
+          "line": 11,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "execute_from_command_line",
+              "local": "execute_from_command_line",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "setdefault",
+          "line": 9,
+          "from": "main",
+          "fromId": "sym:v1:manage.py#function:main@1",
+          "qualifier": "os.environ"
+        },
+        {
+          "name": "ImportError",
+          "line": 13,
+          "from": "main",
+          "fromId": "sym:v1:manage.py#function:main@1",
+          "qualifier": null
+        },
+        {
+          "name": "execute_from_command_line",
+          "line": 18,
+          "from": "main",
+          "fromId": "sym:v1:manage.py#function:main@1",
+          "qualifier": null
+        },
+        {
+          "name": "main",
+          "line": 22,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/__init__.py",
+      "lang": "python",
+      "mtimeMs": 1797294302563.6838,
+      "symbols": [],
+      "imports": [],
+      "importDetails": [],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/admin.py",
+      "lang": "python",
+      "mtimeMs": 1797294302559.3113,
+      "symbols": [],
+      "imports": [
+        "django/contrib"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/contrib",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "admin",
+              "local": "admin",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/apps.py",
+      "lang": "python",
+      "mtimeMs": 1797294302560.2651,
+      "symbols": [
+        {
+          "name": "TestAppConfig",
+          "kind": "class",
+          "line": 4,
+          "endLine": 5,
+          "exported": true,
+          "signature": "TestAppConfig",
+          "file": "test_app/apps.py",
+          "id": "sym:v1:test_app%2Fapps.py#class:TestAppConfig@1",
+          "scope": [],
+          "ordinal": 1
+        }
+      ],
+      "imports": [
+        "django/apps"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/apps",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "AppConfig",
+              "local": "AppConfig",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/migrations/__init__.py",
+      "lang": "python",
+      "mtimeMs": 1797294302565.7305,
+      "symbols": [],
+      "imports": [],
+      "importDetails": [],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/models.py",
+      "lang": "python",
+      "mtimeMs": 1797294302561.3538,
+      "symbols": [],
+      "imports": [
+        "django/db"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/db",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "models",
+              "local": "models",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/tests.py",
+      "lang": "python",
+      "mtimeMs": 1797294302562.6748,
+      "symbols": [],
+      "imports": [
+        "django/test"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/test",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "TestCase",
+              "local": "TestCase",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/urls.py",
+      "lang": "python",
+      "mtimeMs": 1797297607438.7017,
+      "symbols": [],
+      "imports": [
+        "django/urls",
+        "./views"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/urls",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "path",
+              "local": "path",
+              "kind": "named"
+            }
+          ]
+        },
+        {
+          "specifier": "./views",
+          "line": 2,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "index",
+              "local": "index",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "path",
+          "line": 5,
+          "from": "",
+          "fromId": null,
+          "qualifier": null
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    },
+    {
+      "path": "test_app/views.py",
+      "lang": "python",
+      "mtimeMs": 1797296343641.6858,
+      "symbols": [
+        {
+          "name": "index",
+          "kind": "function",
+          "line": 3,
+          "endLine": 11,
+          "exported": true,
+          "signature": "index(request)",
+          "file": "test_app/views.py",
+          "id": "sym:v1:test_app%2Fviews.py#function:index@1",
+          "scope": [],
+          "ordinal": 1
+        }
+      ],
+      "imports": [
+        "django/shortcuts"
+      ],
+      "importDetails": [
+        {
+          "specifier": "django/shortcuts",
+          "line": 1,
+          "kind": "import",
+          "bindings": [
+            {
+              "imported": "render",
+              "local": "render",
+              "kind": "named"
+            }
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "name": "render",
+          "line": 11,
+          "from": "index",
+          "fromId": "sym:v1:test_app%2Fviews.py#function:index@1",
+          "qualifier": null
+        }
+      ],
+      "diagnostic": {
+        "status": "parsed",
+        "errorCount": 0,
+        "missingCount": 0,
+        "issues": []
+      }
+    }
+  ],
+  "excludedDirs": [
+    "node_modules",
+    ".git",
+    ".idea",
+    ".vscode",
+    "dist",
+    "build",
+    "out",
+    "coverage",
+    ".next",
+    ".nuxt",
+    ".cache",
+    "target",
+    "vendor",
+    ".dsh-code-index"
+  ]
+}
